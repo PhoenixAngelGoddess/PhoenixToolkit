@@ -1,3 +1,15 @@
+> **本仓库是二次开发分支：Phoenix Toolkit 凤凰工具箱（非上游官方版本）**
+>
+> 由 **Phoenix Studio** 基于 [Watt Toolkit](https://github.com/BeyondDimension/SteamTools)（上游作者 BeyondDimension，
+> GNU GPL-3.0）修改而来，代码基于上游 `develop@1069bd39`（2026-12-20）。
+> 本分支同样以 **GPL-3.0** 发布，未增加额外限制；修改清单见 [PHOENIX-CHANGES.md](./PHOENIX-CHANGES.md)，
+> 上游署名与商标说明见 [NOTICE.md](./NOTICE.md)，构建方法见 [BUILD.md](./BUILD.md)，
+> 依赖版本见 [DEPENDENCIES.md](./DEPENDENCIES.md)，已知问题见 [KNOWN-ISSUES.md](./KNOWN-ISSUES.md)。
+>
+> 本分支与上游作者无从属或背书关系，问题请提到本仓库而非上游。
+> 下方正文中的「下载渠道」「软件官网」等均为**上游官方**渠道，本分支的构建产物请从
+> [本仓库 Releases](https://github.com/PhoenixAngelGoddess/PhoenixToolkit/releases) 或随发布包获取。
+
 <h1 align="center">Watt Toolkit 🧰 (原名 Steam++)</h1>
 
 <div align="center">
