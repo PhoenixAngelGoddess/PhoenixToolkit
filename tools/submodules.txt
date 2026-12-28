@@ -1,0 +1,18 @@
+# path|url|commit —— 依赖子模块固定版本（无 git 仓库时由 fetch-submodules.ps1 使用）
+ref/ArchiSteamFarm|https://github.com/BeyondDimension/ArchiSteamFarm.git|a768ec43a54ef886180925a1c4ca189026ffd348
+ref/Avalonia.Image2|https://github.com/BeyondDimension/Avalonia.Image2.git|849409adb06b6c763f086a2a7fe5900ff95ff531
+ref/Avalonia8|https://github.com/BeyondDimension/Avalonia8|bcfee5cbfb466a66acfebd8e7bcc3b1185ff1ba6
+ref/Common|https://github.com/BeyondDimension/Common.git|3b2176f08bd7d59f10004ff5ab0e961179eda7ff
+ref/DirectoryPackages|https://github.com/BeyondDimension/DirectoryPackages.git|49f70054f916e314a3596cccf73f93cac673e44f
+ref/Facepunch.Steamworks|https://github.com/BeyondDimension/Facepunch.Steamworks.git|7abc7adbb9980766fd3b23c7aae17954d1d63740
+ref/Fusillade|https://github.com/reactiveui/Fusillade|e53e10aef3c73abd912a2a883d019e3bc3e0772d
+ref/Gameloop.Vdf|https://github.com/BeyondDimension/Gameloop.Vdf.git|8d35bad6c85ba99c5dd0f3dc8465d4a0782abaaa
+ref/Steam4NET|https://github.com/BeyondDimension/Steam4NET.git|3fd00847405b8585e723aa3722f6266814b267a7
+ref/SteamAchievementManager|https://github.com/BeyondDimension/SteamAchievementManager.git|881a31e11038c00be858fa511d0cf52d3ac1305c
+ref/SteamClient|https://github.com/BeyondDimension/SteamClient|b69cae13482a7b8b5167e610da7785aa7941d434
+ref/Titanium-Web-Proxy|https://github.com/BeyondDimension/Titanium-Web-Proxy.git|3f9ffce64dd6737f9496358adfbca0a7486de6c1
+ref/WTTS.MicroServices.ClientSDK|https://github.com/BeyondDimension/WTTS.MicroServices.ClientSDK.git|2c28aa94060d443e2f195eb02749b8bd92c23bc8
+ref/WinAuth|https://github.com/BeyondDimension/WinAuth.git|8931657d26a2767e2f2fac44b0190a6516b36e8b
+ref/appcenter-sdk-dotnet|https://github.com/BeyondDimension/appcenter-sdk-dotnet.git|470deef91278db75b1c55c03f2953527710b8464
+ref/dotnet-packaging|https://github.com/quamotion/dotnet-packaging.git|3f7bd3c61a00ce2c51f4f53f34d149b0ce5f8fdd
+ref/dotnetCampus.Ipc|https://github.com/BeyondDimension/dotnetCampus.Ipc|63ba99c1271eb3a25740f8fb8be3ce6972add42e
