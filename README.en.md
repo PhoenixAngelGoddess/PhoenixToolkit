@@ -1,3 +1,21 @@
+> **This repository is a fork: Phoenix Toolkit (unofficial, not affiliated with upstream)**
+>
+> **Phoenix Toolkit** is a Windows desktop fork of [Watt Toolkit](https://github.com/BeyondDimension/SteamTools)
+> (author: BeyondDimension, licensed **GNU GPL-3.0**), maintained by **Phoenix Studio**.
+> It is based on upstream `develop@1069bd39` (2026-12-20) and is released under the **same GPL-3.0**
+> license with no additional restrictions.
+>
+> - What changed: see [PHOENIX-CHANGES.md](./PHOENIX-CHANGES.md) (ads removed, self-hosted updater,
+>   rebranding to Phoenix Toolkit / self-drawn phoenix icon, accelerator sub-process renamed)
+> - Upstream attribution and trademark notice: [NOTICE.md](./NOTICE.md)
+> - Build instructions: [BUILD.md](./BUILD.md) · Dependencies: [DEPENDENCIES.md](./DEPENDENCIES.md)
+> - Known issues: [KNOWN-ISSUES.md](./KNOWN-ISSUES.md)
+> - Downloads: [Releases](https://github.com/PhoenixAngelGoddess/PhoenixToolkit/releases) on this repository
+>
+> The download channels and official website listed **below** belong to the **upstream project**.
+> This fork has no affiliation with, or endorsement from, the upstream authors; please report issues
+> to this repository, not upstream.
+
 <h1 align="center">Watt Toolkit 🧰 (Former name Steam++)</h1>
 
 <div align="center">
